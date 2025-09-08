@@ -1,0 +1,105 @@
+*{
+    font-family: "Marcellus",sans-serif;
+}
+.fulllist-btn{
+    background-color: #FEA800;
+    color: white;
+    font-weight: bold;
+    
+}
+.fulllist-btn:hover{
+    color: black;
+    background-color: #efab23;
+}
+
+.packagelist-image{
+    height: 200px;
+    width: 300px;
+   object-fit: cover;
+   object-position: center;
+  margin-left: 30px;
+
+}
+.packagelist-section{
+    height: 300px;
+    width: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.packagelist-card{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 50px;
+    margin-top: 50px;
+      /* box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12); */
+       box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    border-radius: 15px;
+}
+.packagelist-description{
+    height: 100%;
+    width: 100%;
+    /* margin-left: 30px; */
+    text-align: justify;
+    /* margin: auto; */
+    padding: 50px;
+}
+
+.packagelist-description h2{
+      color: #efab23;
+    }
+@media (max-width:760px) {
+    .packagelist-card{
+        flex-direction: column;
+       
+    }
+    .packagelist-description {
+        text-align: justify;
+        margin: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .packagelist-image{
+       margin: auto;
+    }
+    
+}
+.packagelist-card:hover{
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+.Pagination{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+  
+}
+.handlepage{
+    background-color: #efab23;
+    font-weight: bold;
+    color: #ffffff;
+}
+.prev{
+    border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    border: 1px solid;
+}
+.page{
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+      border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+.next{
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+    border: 1px solid;
+}
+.handlepage:hover{
+    background-color: #da9409;
+    color: black
+}

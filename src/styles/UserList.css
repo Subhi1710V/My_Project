@@ -1,0 +1,44 @@
+.action-view{
+   
+    background-color: #FEA800;
+    color: white;
+    width: 100px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-right: 10px;
+    
+}
+.action-view:hover{
+    color: #ffffff;
+    background-color: #ebab2b;
+}
+/* .action-delete{
+     
+     background-color: rgb(222, 78, 78);
+     color: white;
+     width: 100px;
+     font-weight: bold;
+     font-size: 16px;
+}
+.action-delete:hover{
+    color: white;
+    background-color: rgb(210, 18, 18);
+} */
+.mobile-card{
+     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1),
+        0 10px 15px rgba(0, 0, 0, 0.05),
+        0 2px 20px rgba(0, 0, 0, 0.08);
+}
+.user-head{
+    font-family: "Marcellus",serif;
+    text-align: center;
+    margin: 20px;
+     font-weight: bold;
+    font-size: 40px;
+}
+@media (min-width:760px) and (max-width:990px) {
+    .action-view{
+        margin-bottom: 20px;
+    }
+    
+}

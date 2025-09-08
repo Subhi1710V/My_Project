@@ -1,0 +1,76 @@
+.Editokbtn{
+ background-color: #efab23;
+ color: white;
+ font-weight: bold;
+ width: 100px;
+}
+.Editokbtn:hover{
+    background-color: #e7a92e;
+    color: black;
+}
+.Adminedit{
+ background-color: #efab23;
+ width: 100px;
+ font-weight: bold;
+ color: white;
+margin-right: 10px;
+}
+.Admindelete{
+   width: 100px;
+ font-weight: bold;
+ color: white;
+ background-color: red;
+
+
+}
+.Admindelete:hover{
+    background-color: rgb(236, 40, 40);
+    color: black;
+
+}
+.Adminedit:hover{
+    background-color: #e7a92e;
+    color: black;
+}
+.backbtn{
+    position: absolute;
+    left: 0;
+    background-color: #e7a92e;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 50%;
+    height: 28px;
+    width: 28px;
+}
+.main-container{
+    position: relative;
+}
+.editinput[readonly]{
+  background-color:#f1efef;
+}
+.modal-overlay{
+    height: 30vh;
+    background-color: rgba(0, 0, 0, 0.2);
+
+}
+.modal-content{
+    height: auto;
+   text-align: center;
+}
+.editokbtn{
+    background-color: #efab23;
+    color: #ffffff;
+    font-weight: bold;
+}
+.editokbtn:hover{
+    background-color: #e7a92e;
+    color: black;
+}
+.Editpackforming{
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1),
+        0 10px 15px rgba(0, 0, 0, 0.05),
+        0 2px 20px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-radius: 10px;
+}

@@ -1,0 +1,28 @@
+.createhotelbtn{
+    background-color: #f4c713;
+}
+.createhotelbtn:hover{
+    background-color: #f1c309;
+}
+.hotelformadd{
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1),
+        0 10px 15px rgba(0, 0, 0, 0.05),
+        0 2px 20px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-radius: 10px;
+}
+.hotellistbackbtn{
+       position: absolute;
+    left: 0;
+    /* top:30%; */
+     background-color: #e7a92e;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 50%;
+    height: 28px;
+    width: 28px;
+}
+.hotellist-container{
+position: relative;
+}

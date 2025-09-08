@@ -1,0 +1,119 @@
+
+.login-container {
+    color: #50568D;
+    width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    text-align: center;
+    overflow: hidden;
+    z-index: -10;
+  
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    margin-top: 5px;
+    font-size: 16px;
+    color: #FEA800;
+}
+
+input[type="email"],
+input[type="password"] {
+    padding: 10px;
+    background-color: white;
+    margin-top: 5px;
+    border: 1px solid #D8D8D8;
+    border-radius: 10px;
+    width: 100%;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    cursor: pointer;
+    transform: translateY(-50%);
+}
+
+.action-row {
+    display: flex;
+    color: #50568D;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.submit,
+.sign-in {
+    background: #50568D;
+    width: 130px;
+    border: none;
+    color: #FEA800;
+    padding: 10px 25px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 5px 5px 5px #CFCFCF;
+}
+
+button:hover {
+    background-color: #50568D;
+}
+
+.signup-link {
+    margin: 20px 0;
+}
+
+a {
+    text-decoration: none;
+    color: #FEA800;
+}
+
+/* .sign-in {
+    background: #FEFEFE;
+    font-weight: 800;
+    width: 150px;
+    border: none;
+    border-radius: 10px;
+    color: #5e82f4;
+    padding: 10px 25px;
+    cursor: pointer;
+    font-size: 16px;
+    box-shadow: 5px 5px 5px #CFCFCF;
+} */
+@media (max-width: 500px) {
+  .login-container {
+    width: 95%;
+    padding: 15px;
+  }
+  .background-shape {
+    width: 250px;
+    height: 250px;
+  }
+  .submit,
+  .sign-in {
+    width: 100%;
+    font-size: 14px;
+    padding: 10px 0;
+  }
+}
+
+.container_background{
+    margin-left:90px;
+    margin-top: 30%;
+  
+}

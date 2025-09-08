@@ -1,0 +1,66 @@
+.createdate{
+    white-space: nowrap;
+}
+.adminview{
+    background-color: #FEA800;
+    color: white;
+    font-weight: bold;
+
+}
+.adminview:hover{
+    background-color: #e6a014;
+    color: black
+}
+.prevbtn{
+      border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+    border: 1px solid;
+}
+.currentbtn{
+      border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+      border-top-right-radius: 0px;
+    border-bottom-right-radius: 0px;
+}
+.nextbtn{
+      border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+    border: 1px solid;
+}
+.page-section{
+       display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.page{
+      background-color: #efab23;
+    font-weight: bold;
+    color: #ffffff;
+}
+.page:hover{
+    background-color: #efab23;
+    color: black;
+}
+.adminpackagecard{
+   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+   border: none; 
+} 
+.adminpackagecard:hover{
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 1);
+}
+.packagebackbtn{
+       position: absolute;
+    left: 0;
+    /* top:30%; */
+     background-color: #e7a92e;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 50%;
+    height: 28px;
+    width: 28px;
+}
+.package-container{
+    position: relative;
+}

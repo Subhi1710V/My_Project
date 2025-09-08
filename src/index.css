@@ -1,0 +1,69 @@
+h1 {
+    font-size: 30px;
+}
+
+h2 {
+    font-size: 28px;
+}
+
+h3 {
+    font-size: 22px;
+}
+
+h4 {
+    font-size: 18px;
+}
+
+h5 {
+    font-size: 16px;
+}
+
+h6 {
+    font-size: 14px;
+}
+
+@media (max-width:768px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    h4 {
+        font-size: 16px;
+    }
+
+    h5 {
+        font-size: 14px;
+    }
+
+    h6 {
+        font-size: 12px;
+    }
+}
+*p{
+   font-size:16px ;
+}
+button{
+    font-size: 16px;
+}
+ul >li{
+    font-size: 15px;
+}
+label{
+    font-size: 16px;
+}
+*::selection{
+    background-color: #f8ba3e;
+    color: black;
+}
+input::placeholder,
+textarea::placeholder {
+  color: rgb(228, 227, 227);
+}

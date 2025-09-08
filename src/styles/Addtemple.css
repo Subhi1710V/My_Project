@@ -1,0 +1,11 @@
+.Addtempleform{
+     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1),
+        0 10px 15px rgba(0, 0, 0, 0.05),
+        0 2px 20px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-radius: 10px;
+}
+.addtemplebtn{
+    width: 200px;
+    background-color: #efab23;
+}

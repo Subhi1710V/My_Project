@@ -1,0 +1,31 @@
+.dashboard-card {
+  width:200px;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.dashboard-title {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.dashboard-value {
+  font-size: 32px;
+  font-weight: bold;
+}
+.dropdowntext.nav-link {
+  color: black !important;
+  text-decoration: none;
+}
+
+.dropdowntext.nav-link:hover {
+  color: white !important;
+}

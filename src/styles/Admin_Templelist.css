@@ -1,0 +1,25 @@
+.templelistcard{
+    box-shadow: 5px 5px 6px rgba(0,0,0,0.5);
+    border: none;
+    background-color: #f8ecb2;
+}
+.templelistcard:hover{
+    background-color: #fae78b;
+     box-shadow: 5px 5px 6px rgba(0,0,0,0.5);
+}
+.templelistbtn{
+    background-color: #f4cc09;
+    color: white;
+}
+.templelistbtn:hover{
+    background-color: #ffd503;
+    color: black;
+}
+.templelistheading{
+    color: #f6cf0f;
+}
+.templelistcard{
+    border-radius: 10px;
+    box-shadow: 4px 5px 6px rgba(0,0,0,0.5);
+    border: none;
+}

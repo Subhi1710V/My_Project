@@ -1,0 +1,70 @@
+.action-delete {
+
+    background-color: rgb(222, 78, 78);
+    color: white;
+    width: 100px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.action-delete:hover {
+    color: white;
+    background-color: rgb(210, 18, 18);
+}
+
+.back-btn {
+    background-color: #FEA800;
+    color: white;
+    width: 100px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-right: 40px;
+}
+
+.back-btn:hover {
+    color: #ffffff;
+    background-color: #ebab2b;
+}
+
+@media (max-width:350px) {
+    .back-btn {
+        margin-bottom: 20px;
+    }
+}
+
+.userstrong {
+    font-family: "Marcellus", sans-serif;
+    font-size: 20px;
+    color: #444c96;
+}
+
+.view-header {
+    font-family: "Marcellus", sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+    text-align: center;
+    margin: 20px;
+}
+
+.usercard {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1),
+        0 10px 15px rgba(0, 0, 0, 0.05),
+        0 2px 20px rgba(0, 0, 0, 0.08);
+    background-color: #f9f5f9;
+}
+.user-unfound{
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: "Marcellus",sans-serif;
+}
+.table-head{
+    font-family: "Marcellus",sans-serif;
+    font-weight: bold;
+    font-size: 20px;
+}
+.table-body{
+    font-family: "space-grotesk",sans-serif;
+    font-size: 18px;
+    
+}

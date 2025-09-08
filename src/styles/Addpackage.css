@@ -1,0 +1,55 @@
+.Addbtn{
+    background-color: #efab23;
+    height: 50px;
+    width: 160px;
+    font-weight: bold;
+    color: white;
+    margin: 30px;
+
+}
+.Addbtn:hover{
+    background-color: #f8ba3e;
+    color: black;
+}
+.modal-overlay{
+    height: 30vh;
+    background-color: rgba(0, 0, 0, 0.2);
+
+}
+.modal-content{
+    height: auto;
+   text-align: center;
+}
+.addokbtn{
+    background-color: #f8ba3e;
+    color: white;
+    font-weight: bold;
+}
+.addokbtn:hover{
+    background-color: #efab23;
+    color: black;
+    
+}
+.packagecontain{
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1),
+        0 10px 15px rgba(0, 0, 0, 0.05),
+        0 2px 20px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    border-radius: 10px;
+}
+.Addpackbackbtn{
+       position: absolute;
+    left: 0;
+    /* top:30%; */
+     background-color: #e7a92e;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 50%;
+    height: 28px;
+    width: 28px;
+}
+
+.addpack-container{
+    position: relative;
+}

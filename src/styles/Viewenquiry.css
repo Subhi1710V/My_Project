@@ -1,0 +1,67 @@
+
+.replybtn{
+    background-color: #FEA800;
+}
+.replybtn:hover{
+    background-color: #f1ad27;
+}
+.statusbtn{
+     background-color: #FEA800;
+     white-space: nowrap;
+}
+.statusbtn:hover{
+      background-color: #f1ad27;
+}
+.enquiryforms{
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1),
+        0 10px 15px rgba(0, 0, 0, 0.05),
+        0 2px 20px rgba(0, 0, 0, 0.08);
+}
+.EditReplying{
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid; */
+    width: 150px;
+}
+.StatusEdit{
+     display: flex;
+    justify-content: space-between;
+    /* border: 1px solid; */
+    width: 250px;
+}
+@media (max-width:768px) {
+   .statusbtn{
+    margin-right: 2px;
+   }
+   .replybtn{
+    margin-right: 2px;
+   }
+   .querybackbtn{
+       position: absolute;
+    left:0;
+       background-color: #e7a92e;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 50%;
+    height: 20px;
+    width: 20px;
+   }
+    
+}
+.querybackbtn{
+    position: absolute;
+    left:0;
+       background-color: #e7a92e;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 50%;
+    height: 28px;
+    width: 28px;
+
+}
+.main-query-container{
+    position: relative;
+
+}

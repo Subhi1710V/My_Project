@@ -1,0 +1,297 @@
+/* .pack-head {
+    font-family: "Marcellus", serif;
+    text-align: center;
+    padding: 10px;
+}
+
+.packdetail-card {
+    text-align: center;
+    margin: auto;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1),
+        0 10px 15px rgba(0, 0, 0, 0.05),
+        0 2px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* .booknow {
+    margin-right: 40px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+} */
+
+.pack-subhead {
+    font-family: "Marcellus", serif;
+    margin-top: 30px;
+}
+
+.Package-details {
+    margin: auto;
+    text-align: justify;
+}
+
+@media (max-width:468px) {
+    .booknow {
+        white-space: nowrap;
+        color: white;
+    }
+    .modal-content{
+        width: 100%;
+    }
+}
+
+/* .destination-card{
+   
+  font-family: 'Space Grotesk', sans-serif;
+
+
+} */
+
+
+/* .destiny-card {
+    overflow: hidden;
+    max-height: 0;
+    opacity: 0;
+    transition: all 1s ease-in-out;
+    font-family: 'Space Grotesk', sans-serif;
+    box-shadow: none;
+}
+
+.destiny-card.open {
+    max-height: 300px;
+
+    opacity: 1;
+}
+
+.destiny-card p {
+    text-align: justify;
+}
+
+
+
+.inner-card,
+.inner-card1,
+.inner-card2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    font-family: 'Space Grotesk', sans-serif;
+    background-color: #fff;
+    position: relative;
+    /* optional if you need absolute children inside 
+}*/
+
+/* .destination-card,
+.destination-card1,
+.destination-card2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.plus,
+.plus1,
+.plus2 {
+    font-size: 24px;
+    color: #FEA800;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    padding: 5px 10px;
+    font-weight: bold;
+}
+
+ /* .priceview {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    height: 150px;
+    width: 95%;
+
+
+}  */
+
+.priceviewbtn {
+    display: flex;
+    font-size: 20px;
+    height: 40px;
+    justify-content: center;
+    width: 150px;
+    border-radius: 6px;
+    background-color: #FEA800;
+    color: #fff;
+    font-weight: bold;
+    align-items: center;
+}
+
+/* .package-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-bottom: 70px;
+} */
+
+.singlepage-card {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1),
+        0 10px 15px rgba(0, 0, 0, 0.05),
+        0 2px 20px rgba(0, 0, 0, 0.08);
+    margin-top: 100px;
+
+}
+
+.singlepage-image {
+    height: 300px;
+    width: 320px;
+/* object-fit: cover;
+   object-position: center; */
+}
+
+.singlepage-description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    text-align: justify;
+}
+
+.singlepage-section {
+    height: 350px;
+    width: 400px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.singlepage-description h1 {
+    color: #FEA800;
+}
+
+@media (max-width:1000px) {
+    .singlepage-card {
+        flex-direction: column;
+    }
+
+    .singlepage-description {
+        text-align: justify;
+        margin: auto;
+    }
+
+}
+
+.booknow {
+    margin-right: 40px;
+    color: #FEA800;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #50568D;
+}
+
+.booknow:hover {
+    background-color: #FEA800;
+    color: #50568D;
+
+}
+
+.booknow-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px;
+}
+
+.comment-section {
+
+    margin-top: 50px;
+    max-width: 800px;
+  width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+   box-shadow: 3px 4px 6px rgba(0,0,0,0.7);
+}
+
+textarea {
+    width: 100%;
+}
+
+h5 {
+    color: #FEA800;
+}
+
+.singlepage-date {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 50vh;
+    width: 100%;
+    z-index: 1000;
+    padding: 60px;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 30px;
+    max-height:auto;
+    width: auto;
+    border-radius: 10px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    position: relative;
+
+}
+.btn-close{
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 20px;
+}
+.bookbutton{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin: 30px;
+   
+}
+.bookbutton-inner{
+    background-color: #FEA800;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    padding: 10px;
+    width: 100px;
+    border-radius: 10px;
+}
+.modal-content p{
+    /* font-size: 25px; */
+    font-weight: bold;
+    color: #FEA800;
+}
+.okbutton{
+    background-color: #50568D;
+    color: white;
+    font-weight: bold;
+
+}
+.okbutton:hover{
+    background-color: #313db0;
+    color: #fff;
+}
